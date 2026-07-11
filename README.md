@@ -5,11 +5,11 @@ Homebrew tap for FinRadar tools.
 ## Install
 
 ```bash
-brew install MarounAntoun/tap/finradar
+brew install finradar-ai/tap/finradar
 ```
 
 This installs the `finradar` CLI — a command-line client for the
-[FinRadar](https://uat.finradarapi.com/integrations/cli) REST API.
+[FinRadar](https://api.finradar.ai/integrations/cli) REST API.
 
 ## Update
 
@@ -19,5 +19,5 @@ brew upgrade finradar
 
 ## Source
 
-Binaries are released from [MarounAntoun/finradar-cli](https://github.com/MarounAntoun/finradar-cli).
+Binaries are released from [finradar-ai/cli](https://github.com/finradar-ai/cli).
 Formula is patched automatically by the release CI on every `cli-v*` tag.
