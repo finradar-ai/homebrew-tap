@@ -7,17 +7,17 @@
 class Finradar < Formula
   desc "FinRadar CLI — query SEC filings and insider data from the terminal"
   homepage "https://github.com/finradar-ai/cli"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     url "https://github.com/finradar-ai/cli/releases/download/cli-v#{version}/finradar-macos"
-    sha256 "c278432d075951a063a6ff2058940d9c43c0327af8707fc3bd9a73f549286c47"
+    sha256 "5bd64ca8e8c29b59d425a5739b48f91e07cf823e34a0e4c9a2ad4ce94d6f5578"
   end
 
   on_linux do
     url "https://github.com/finradar-ai/cli/releases/download/cli-v#{version}/finradar-linux"
-    sha256 "e0560eccfd83e749dc29c6698f0064356b30d014e58995e48073fb436ac4e820"
+    sha256 "e05290e877712da016b59362596699a56fc89c6bca22b558f54f52fb2fbcca30"
   end
 
   def install
